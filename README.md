@@ -1,4 +1,4 @@
-# TCGA Capstone: Does your gene respond to p53 loss?
+# TCGA Capstone: Does FOXM1 gene respond to p53 loss?
 
 ## The Question
 
