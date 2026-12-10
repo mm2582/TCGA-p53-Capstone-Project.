@@ -26,7 +26,3 @@ FOXM1 is higher in TP53-mutant breast cancer, median difference +1.26 on the log
 ## Extension Summary (Option B)
 
 I tested whether FOXM1 copy number could explain the expression difference between TP53-mutant and wild-type tumours. Copy number differs slightly (median difference 0.035, p = 0.003) and correlates moderately with expression (Spearman r = 0.41), but the magnitude is too small to account for the +1.26 log2 TPM expression difference. Gene dosage is therefore a modest confounder but not the primary driver — loss of p53 function remains the main explanation.
-
-## Data Sources
-
-- https://github.com/HocheggerLab/tcga-capstone-2026
