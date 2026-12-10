@@ -29,5 +29,4 @@ I tested whether FOXM1 copy number could explain the expression difference betwe
 
 ## Data Sources
 
-- The Cancer Genome Atlas (TCGA): https://www.cancer.gov/tcga
-- Genotype-Tissue Expression (GTEx) Project
+- https://github.com/HocheggerLab/tcga-capstone-2026
