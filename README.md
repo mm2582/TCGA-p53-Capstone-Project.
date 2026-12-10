@@ -13,9 +13,9 @@ Does the expression of **FOXM1** respond to loss of p53 function in human tumour
 ## How to Run
 
 1. Open each notebook in Google Colab:
-   - `01_cohort_table.ipynb` — cleans the phenotype data and produces Table 1
-   - `02_p53_analysis.ipynb` — runs the core analysis (landscape, comparisons, figure)
-   - `03_extension.ipynb` — Option B: tests whether FOXM1 copy number confounds the result
+   - `copy_01_cohort_table.ipynb` — cleans the phenotype data and produces Table 1
+   - `copy_02_p53_analysis.ipynb` — runs the core analysis (landscape, comparisons, figure)
+   - `copy_03_extension.ipynb` — Option B: tests whether FOXM1 copy number confounds the result
 2. In each notebook, set `STUDENT_ID = "mm2582"` in the setup cell.
 3. Run all cells from top to bottom.
 
